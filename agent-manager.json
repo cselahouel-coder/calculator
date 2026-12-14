@@ -1,0 +1,17 @@
+{
+  "worktrees": {},
+  "sessions": {},
+  "tabOrder": {
+    "local": [
+      "pending:69bf4c7b-1970-487f-9b40-7eeb4a34e0b2",
+      "pending:95026288-2a54-45c1-8c09-55bdf71f8718",
+      "ses_d94aa3dd8ffehSWP7C58eYAJaP"
+    ]
+  },
+  "sessionsCollapsed": true,
+  "activeTarget": {
+    "projectId": "prj-4ae18bafc95e",
+    "kind": "session",
+    "sessionId": "ses_d94aa3dd8ffehSWP7C58eYAJaP"
+  }
+}
